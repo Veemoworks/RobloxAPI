@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "RobloxAPI", "RobloxAPI", "{BA7E8336-BEFA-4CE1-B045-D40EA3601227}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RobloxAPI.Shared", "RobloxAPI\RobloxAPI.Shared\RobloxAPI.Shared.csproj", "{58E74045-AA3C-432B-8A6D-2A0BA040DBB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RobloxAPI.Core", "RobloxAPI\RobloxAPI.Core\RobloxAPI.Core.csproj", "{087F9596-9869-418A-99FB-C9A9297D5316}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RobloxAPI.API", "RobloxAPI\RobloxAPI.API\RobloxAPI.API.csproj", "{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{58E74045-AA3C-432B-8A6D-2A0BA040DBB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58E74045-AA3C-432B-8A6D-2A0BA040DBB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58E74045-AA3C-432B-8A6D-2A0BA040DBB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58E74045-AA3C-432B-8A6D-2A0BA040DBB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{087F9596-9869-418A-99FB-C9A9297D5316}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{087F9596-9869-418A-99FB-C9A9297D5316}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{087F9596-9869-418A-99FB-C9A9297D5316}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{087F9596-9869-418A-99FB-C9A9297D5316}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{58E74045-AA3C-432B-8A6D-2A0BA040DBB8} = {BA7E8336-BEFA-4CE1-B045-D40EA3601227}
+		{087F9596-9869-418A-99FB-C9A9297D5316} = {BA7E8336-BEFA-4CE1-B045-D40EA3601227}
+		{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A} = {BA7E8336-BEFA-4CE1-B045-D40EA3601227}
+	EndGlobalSection
+EndGlobal
