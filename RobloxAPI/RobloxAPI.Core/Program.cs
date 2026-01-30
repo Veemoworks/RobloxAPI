@@ -23,7 +23,7 @@ internal abstract class Program
                     user = Console.ReadLine();
                     if (user == string.Empty) continue;
                     t = true;
-                    Console.WriteLine("\n");
+                    Console.WriteLine();
                 }
 
                 var data = await Players.FetchDetails.FetchbyUsername(user);
@@ -55,12 +55,66 @@ internal abstract class Program
                 {
                     Console.WriteLine("No user details found.");
                 }
-
                 break;
             default:
                 Console.WriteLine("Invalid Input!");
                 break;
         }
+    }
+
+    private static async Task BulkSearch()
+    {
+        string[] ids = { };
+        int[] groupIds = [ ];
+        Console.Clear();
+        Console.Write("Bulk Search:\n1. Usernames\n2. Groups\n");
+        var input = Console.ReadLine();
+
+        switch (input)
+        {
+            case "1":
+                while (true)
+                {
+                    Console.Clear();
+                    Console.Write("Enter Usernames: ");
+                    var usr = Console.ReadLine();
+                    if (usr == string.Empty) continue;
+                    ids = usr.Split(',');
+                    break;
+                }
+                var data = await Players.FetchBulkDetails.BulkUsers(ids);
+                Console.WriteLine(data.Item1 ? JsonSerializer.Serialize(data.Item2, new JsonSerializerOptions { WriteIndented = true }) : "No user details found.");
+                break;
+            case "2":
+                while (true)
+                {
+                    Console.Clear();
+                    Console.Write("Enter Group IDs: ");
+                    var usr = Console.ReadLine();
+                    if (usr == string.Empty) continue;
+                    try
+                    {
+                        var tempIds = usr.Split(',');
+                        groupIds = Array.ConvertAll(tempIds, int.Parse);
+                    }
+                    catch
+                    {
+                        Console.Beep();
+                        Console.Write("Please enter integers only!");
+                        continue;
+                    }
+                    break;
+                }
+                var datagroup = await Groups.FetchBulkDetails.GroupSearch(groupIds);
+                Console.WriteLine(datagroup);
+                //Console.WriteLine(datagroup.Item1 ? JsonSerializer.Serialize(datagroup.Item2, new JsonSerializerOptions { WriteIndented = true }) : "No user details found.");
+                break;
+            default:
+                Console.Beep();
+                Console.WriteLine("Invalid input!");
+                break;
+        }
+
     }
 
     private static void Main()
@@ -69,13 +123,16 @@ internal abstract class Program
         while (true)
         {
             Console.Clear();
-            Console.Write("RobloxAPI Project by AVeemo(@VeraVeemo) V0.1\n1. Fetch User Details\n\n> ");
+            Console.Write("RobloxAPI Project by AVeemo(@VeraVeemo) V0.1\n1. Fetch User Details\n2. Bulk Search\n\n> ");
             var inp = Console.ReadLine();
 
             switch (inp)
             {
                 case "1":
                     _ = FetchUDetails();
+                    break;
+                case "2":
+                    _ = BulkSearch();
                     break;
                 default:
                     Console.Beep();

@@ -1,5 +1,8 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "RobloxAPI", "RobloxAPI", "{BA7E8336-BEFA-4CE1-B045-D40EA3601227}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RobloxAPI.Shared", "RobloxAPI\RobloxAPI.Shared\RobloxAPI.Shared.csproj", "{58E74045-AA3C-432B-8A6D-2A0BA040DBB8}"
@@ -7,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RobloxAPI.Core", "RobloxAPI\RobloxAPI.Core\RobloxAPI.Core.csproj", "{087F9596-9869-418A-99FB-C9A9297D5316}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RobloxAPI.API", "RobloxAPI\RobloxAPI.API\RobloxAPI.API.csproj", "{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Interface", "Interface\Interface.csproj", "{FCE6040A-7DC9-42E8-937E-644AC0DF0EF9}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -26,10 +31,18 @@ Global
 		{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCE6040A-7DC9-42E8-937E-644AC0DF0EF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCE6040A-7DC9-42E8-937E-644AC0DF0EF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCE6040A-7DC9-42E8-937E-644AC0DF0EF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCE6040A-7DC9-42E8-937E-644AC0DF0EF9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{58E74045-AA3C-432B-8A6D-2A0BA040DBB8} = {BA7E8336-BEFA-4CE1-B045-D40EA3601227}
 		{087F9596-9869-418A-99FB-C9A9297D5316} = {BA7E8336-BEFA-4CE1-B045-D40EA3601227}
 		{D08F1BEB-0E15-40C4-BB56-EF6D90341F5A} = {BA7E8336-BEFA-4CE1-B045-D40EA3601227}
+		{FCE6040A-7DC9-42E8-937E-644AC0DF0EF9} = {BA7E8336-BEFA-4CE1-B045-D40EA3601227}
 	EndGlobalSection
 EndGlobal
